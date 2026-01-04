@@ -15,5 +15,11 @@
 ## Unity Version
 * Unity 6.2 (6000.2.10f1)
 
+## Warning
+* Scripts are updated only when the script content is updated, static variables will be saved between play test's
+
 ## Other
-Don't listen to other people....
+* I use rider to code
+* Don't listen to other people....
+* My UI location ![](Trash/UnityUI.png)
+* Folder ``/Ideas``, for ideas, roadmap, references, bugs

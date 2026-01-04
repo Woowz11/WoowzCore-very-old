@@ -46,7 +46,7 @@
     <Analyzer Include="W:\Programs\Unity\6000.2.10f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
+    <Compile Include="Assets\Code\Hi.cs" />
     <Reference Include="UnityEngine">
       <HintPath>W:\Programs\Unity\6000.2.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
     </Reference>
