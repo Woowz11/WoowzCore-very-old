@@ -46,9 +46,9 @@
     <Analyzer Include="W:\Programs\Unity\6000.2.10f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Code\Base\WC\WCLogger.cs" />
+    <Compile Include="Assets\Code\Base\WL\WL.cs" />
     <Compile Include="Assets\Code\Base\Logger.cs" />
-    <Compile Include="Assets\Code\Base\WC\WC.cs" />
+    <Compile Include="Assets\Code\Base\WL\WLLogger.cs" />
     <Reference Include="UnityEngine">
       <HintPath>W:\Programs\Unity\6000.2.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
     </Reference>

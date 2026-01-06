@@ -47,6 +47,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Editor\Code\CompileHook.cs" />
+    <Compile Include="Assets\Editor\Code\HierarchyIcons.cs" />
+    <Compile Include="Assets\Editor\Code\HierarchyIcon.cs" />
+    <Compile Include="Assets\Editor\Code\HierarchyIconDrawer.cs" />
+    <Compile Include="Assets\Editor\Code\ExplorerTreeIconDrawer.cs" />
     <Reference Include="UnityEngine">
       <HintPath>W:\Programs\Unity\6000.2.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
     </Reference>
