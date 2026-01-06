@@ -1,6 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{04a668c2-e115-dbde-e342-49327368e952}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{ecd93e26-a19b-088e-d19d-33c28f8cbb89}"
 EndProject
 Global
@@ -8,6 +10,8 @@ Global
 		Debug|Any CPU = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04a668c2-e115-dbde-e342-49327368e952}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04a668c2-e115-dbde-e342-49327368e952}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ecd93e26-a19b-088e-d19d-33c28f8cbb89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{ecd93e26-a19b-088e-d19d-33c28f8cbb89}.Debug|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection

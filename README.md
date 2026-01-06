@@ -1,5 +1,3 @@
-# HELLO MISINSPIRED, I SEE YOU))))))))))
-
 ## Rules
 * Do not use TextMeshPro (only legacy)
 * Folders system
