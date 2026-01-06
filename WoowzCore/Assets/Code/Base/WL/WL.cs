@@ -1,3 +1,5 @@
+using System;
+using Mono.Cecil.Cil;
 using UnityEngine;
 
 public static class WL{
@@ -10,9 +12,14 @@ public static class WL{
 		Debug.Log("C# Скомпилирован!");
 		
 		// Init my own services
-		Logger = new WLLogger();
-		
-		Debug.Log("Сервисы Запущены!");
+		  String = new WLString();
+		__Logger = new WLLogger();
+
+		try{
+			Logger.Info("Сервисы Запущены!");
+		}catch(Exception e){
+			Logger.Fatal("Произошла ошибка при инициализации игры!", e);
+		}
 	}
 	private static bool __Initialized;
 	
@@ -23,13 +30,17 @@ public static class WL{
 	private static void __StartGame(){
 		if( __Started    ){ return;       } __Started = true;
 		if(!__Initialized){ __InitGame(); }
-		
-		Debug.Log("--- WoowzCore Dev Test ---");
-		Debug.Log("any debug info");
 
-		Application.quitting += __StopGame;
+		try{
+			Logger.Info("--- WoowzCore Dev Test ---");
+			Logger.Info("any debug info");
+
+			Application.quitting += __StopGame;
 		
-		Debug.Log("--------------------------");
+			Logger.Info("--------------------------");
+		}catch(Exception e){
+			Logger.Fatal("Произошла ошибка при запуске игры!", e);
+		}
 	}
 	private static bool __Started;
 
@@ -39,12 +50,22 @@ public static class WL{
 	private static void __StopGame(){
 		if(!__Started){ return; } __Started = false;
 
-		Debug.Log("Остановка...");
 		Application.quitting -= __StopGame;
+		
+		try{
+			Logger.Info("Остановка...");
+		}catch(Exception e){
+			Logger.Fatal("Произошла ошибка при остановке игры!", e);
+		}
 	}
 	
 	/// <summary>
 	/// Используется для отправки сообщений
 	/// </summary>
-	public static WLLogger Logger{ get; private set; }
+	public static WLLogger __Logger{ get; private set; }
+	
+	/// <summary>
+	/// Используется для работы со строками
+	/// </summary>
+	public static WLString String{ get; private set; }
 }

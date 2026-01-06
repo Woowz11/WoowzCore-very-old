@@ -47,6 +47,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Code\Base\WL\WL.cs" />
+    <Compile Include="Assets\Code\Base\Enum.cs" />
+    <Compile Include="Assets\Code\Base\WL\WLString.cs" />
     <Compile Include="Assets\Code\Base\Logger.cs" />
     <Compile Include="Assets\Code\Base\WL\WLLogger.cs" />
     <Reference Include="UnityEngine">
