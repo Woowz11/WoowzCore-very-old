@@ -84,6 +84,7 @@
 	```
 * An additional variable inside the function can be added to the end of the name ``__``
 * Use a lot try-catch
+* I use caching a lot
 
 ## Other
 * I use rider to code
